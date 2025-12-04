@@ -1,0 +1,27 @@
+body{
+    font-size: 18px, black;
+    background-color: linear-gradient(45deg,black,orange);
+}
+
+h1{
+    font-size: 20px, black;
+}
+.Playwrite{
+    font-family: "Playwrite US Trad Guides", cursive;
+}
+.Orbitron{
+    font-family: "Orbitron", sans-serif;
+    
+}
+.Bebas{
+    font-family: "Bebas Neue", sans-serif;
+}
+.Dancing{
+    font-family: "Dancing Script", cursive;
+}
+.Anton{
+    font-family: "Anton", sans-serif;
+}
+.Savate{
+    font-family: "Savate", sans-serif;
+}
